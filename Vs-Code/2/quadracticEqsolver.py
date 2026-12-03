@@ -28,3 +28,4 @@ try:
         print("Coefficent of x² can't be zero")
 except ValueError:
     print("Please enter valid numeric coefficient")
+#quadratic equation solver completed
